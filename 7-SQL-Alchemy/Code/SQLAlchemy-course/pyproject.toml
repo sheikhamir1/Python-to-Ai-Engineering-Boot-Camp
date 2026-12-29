@@ -1,0 +1,2 @@
+[tool.fastapi]
+entrypoint = "genai_app.main:app"
