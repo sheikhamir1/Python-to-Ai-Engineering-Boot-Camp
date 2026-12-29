@@ -1,0 +1,14 @@
+body {
+  text-align: center;
+}
+.heading {
+  font-size: 50px;
+  margin: auto;
+  border-bottom: rgb(30, 214, 13) 1px solid;
+  margin-top: 50px;
+}
+h2 {
+  text-transform: capitalize;
+  font-size: 30px;
+  color: rgb(142, 13, 216);
+}
