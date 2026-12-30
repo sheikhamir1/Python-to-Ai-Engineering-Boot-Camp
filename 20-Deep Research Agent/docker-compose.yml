@@ -1,0 +1,60 @@
+# =============================================================================
+# Deep Research Agent - Docker Compose
+# =============================================================================
+# Usage:
+#   docker compose up -d
+#   docker compose run --rm app python main.py
+#   docker compose run --rm app python main.py --resume <run_id>
+#   docker compose run --rm app python main.py --list-checkpoints
+# =============================================================================
+
+services:
+  app:
+    build: .
+    container_name: autonomuisdeep-research-agent
+    env_file: .env
+    environment:
+      - OLLAMA_URL=http://ollama:11434/api/embed
+      - OLLAMA_HOST=http://ollama:11434
+    volumes:
+      - ./checkpoints:/app/checkpoints
+      - ./logs:/app/logs
+      - ./output:/app/output
+    stdin_open: true
+    tty: true
+    restart: unless-stopped
+    depends_on:
+      - ollama
+
+  # Streamlit UI service
+  ui:
+    build: .
+    container_name: autonomuisdeep-research-agent-ui
+    env_file: .env
+    environment:
+      - OLLAMA_URL=http://ollama:11434/api/embed
+      - OLLAMA_HOST=http://ollama:11434
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./checkpoints:/app/checkpoints
+      - ./logs:/app/logs
+      - ./output:/app/output
+    command: streamlit run app.py --server.port=8501 --server.address=0.0.0.0 --server.headless=true
+    depends_on:
+      - ollama
+
+  # Ollama service for local embeddings
+  ollama:
+    image: ollama/ollama:latest
+    container_name: deep-research-ollama
+    ports:
+      - "11435:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    restart: unless-stopped
+    environment:
+      - OLLAMA_HOST=0.0.0.0
+
+volumes:
+  ollama_data:

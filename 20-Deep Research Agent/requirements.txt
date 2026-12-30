@@ -1,0 +1,29 @@
+# Core LangGraph & LangChain
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-google-genai>=2.0.0
+langchain-groq>=0.1.0
+
+# Web search
+tavily-python>=0.5.0
+
+# Environment & config
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+typing-extensions>=4.0.0
+
+# HTTP client (for Ollama embedding API)
+requests>=2.31.0
+
+# Observability (optional)
+langsmith>=0.1.0
+
+# CLI
+typer>=0.12.0
+
+# Testing
+pytest>=8.0.0
+
+# Streamlit UI
+streamlit>=1.30.0

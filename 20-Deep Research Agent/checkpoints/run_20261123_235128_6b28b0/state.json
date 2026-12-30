@@ -1,0 +1,63 @@
+{
+  "topic": "what is agentic ai",
+  "run_id": "run_20261123_235128_6b28b0",
+  "sections_per_topic": 1,
+  "search_max_results": 1,
+  "toc": [
+    {
+      "title": "Introduction to Agentic AI and Core Definitions",
+      "description": "Explores the fundamental concepts of Agentic AI, defining how autonomous agents differ from traditional generative AI models.",
+      "order": 1
+    },
+    {
+      "title": "Architectural Components of Agentic AI Systems",
+      "description": "Examines the core technical building blocks, including planning modules, memory systems, and tool integration interfaces.",
+      "order": 2
+    },
+    {
+      "title": "Autonomous Decision Making and Goal Pursuit",
+      "description": "Analyzes how agentic systems break down high-level objectives into sequential steps and execute them without constant human intervention.",
+      "order": 3
+    },
+    {
+      "title": "Tool Use and External Environment Interaction",
+      "description": "Covers how agentic AI utilizes APIs, code interpreters, and external software environments to accomplish complex tasks.",
+      "order": 4
+    },
+    {
+      "title": "Multi-Agent Collaboration and Communication",
+      "description": "Discusses frameworks where multiple autonomous agents interact, negotiate, and collaborate to solve large-scale problems.",
+      "order": 5
+    },
+    {
+      "title": "Real-World Applications and Industry Use Cases",
+      "description": "Reviews current implementations of agentic AI across software engineering, enterprise automation, and scientific research.",
+      "order": 6
+    },
+    {
+      "title": "Safety, Alignment, and Control Challenges",
+      "description": "Addresses the risks of autonomous agent behavior, alignment problems, and strategies for maintaining human oversight.",
+      "order": 7
+    },
+    {
+      "title": "Future Trajectories and Evolution of Agentic Systems",
+      "description": "Looks ahead at the future research directions and technological advancements expected in the field of agentic artificial intelligence.",
+      "order": 8
+    }
+  ],
+  "toc_approval_status": "approved",
+  "toc_user_feedback": null,
+  "current_section_index": 0,
+  "deduped_blocks": [],
+  "master_outline": [],
+  "evidence_buckets": {},
+  "outline_generation_complete": false,
+  "outline_leaf_nodes": [],
+  "current_leaf_index": 0,
+  "rolling_memory_summary": "",
+  "previous_section_tail": "",
+  "section_writing_complete": false,
+  "model_in_use": "gemini-3.5-flash-lite",
+  "research_phase": "section_writing",
+  "completed_sections": []
+}

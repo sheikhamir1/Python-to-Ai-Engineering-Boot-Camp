@@ -1,0 +1,124 @@
+{
+  "topic": "whaat is agentic ai , explain only i one section",
+  "run_id": "run_20261123_235942_b6136a",
+  "sections_per_topic": 1,
+  "search_max_results": 1,
+  "toc": [
+    {
+      "title": "Comprehensive Overview of Agentic AI and Its Core Mechanisms",
+      "description": "This single section explores the definition, foundational architecture, and autonomous capabilities that define agentic artificial intelligence systems.",
+      "order": 1
+    }
+  ],
+  "toc_approval_status": "approved",
+  "toc_user_feedback": null,
+  "current_section_index": 1,
+  "deduped_blocks": [
+    {
+      "claim": "Agentic AI is a system architecture using autonomous software agents for tasks in a coordinated workflow, a concept advanced by Andrew Ng.",
+      "source_id": "source_1",
+      "canonical_ref": "",
+      "subtopic_label": "Definition of Agentic AI",
+      "verbatim": "Agentic AI refers to a system architecture that employs autonomous software agents to carry out distinct tasks within a coordinated workflow, a concept advanced by AI researcher Andrew Ng.",
+      "source_url": "https://c3.ai/blog/agentic-ai-explained",
+      "source_title": "Agentic AI Explained: A Guide for the Enterprise | C3 AI"
+    },
+    {
+      "claim": "Agents in Agentic AI are purpose-built for specific roles and can work in sequence or in parallel.",
+      "source_id": "source_1",
+      "canonical_ref": "",
+      "subtopic_label": "Agent Roles and Operation",
+      "verbatim": "Each agent is purpose-built for a specific role, such as retrieving data, executing models, applying logic, or interacting with external tools, working in sequence or in parallel as the situation demands.",
+      "source_url": "https://c3.ai/blog/agentic-ai-explained",
+      "source_title": "Agentic AI Explained: A Guide for the Enterprise | C3 AI"
+    },
+    {
+      "claim": "The core structure of Agentic AI relies on an orchestration layer to direct task flow and manage communication between agents.",
+      "source_id": "source_1",
+      "canonical_ref": "",
+      "subtopic_label": "Orchestration Layer",
+      "verbatim": "The core structure relies on an orchestration layer that directs task flow and manages communication between agents.",
+      "source_url": "https://c3.ai/blog/agentic-ai-explained",
+      "source_title": "Agentic AI Explained: A Guide for the Enterprise | C3 AI"
+    },
+    {
+      "claim": "Agents in Agentic AI revise earlier steps based on updated inputs instead of restarting from scratch when new data enters the system.",
+      "source_id": "source_1",
+      "canonical_ref": "",
+      "subtopic_label": "Adaptability and State-awareness",
+      "verbatim": "When new data enters the system, agents don’t restart from scratch; they revise earlier steps based on updated inputs.",
+      "source_url": "https://c3.ai/blog/agentic-ai-explained",
+      "source_title": "Agentic AI Explained: A Guide for the Enterprise | C3 AI"
+    },
+    {
+      "claim": "The ability to revise steps based on updated inputs makes the Agentic AI architecture adaptable and state-aware.",
+      "source_id": "source_1",
+      "canonical_ref": "",
+      "subtopic_label": "Adaptability and State-awareness",
+      "verbatim": "This makes the architecture adaptable and state-aware.",
+      "source_url": "https://c3.ai/blog/agentic-ai-explained",
+      "source_title": "Agentic AI Explained: A Guide for the Enterprise | C3 AI"
+    }
+  ],
+  "master_outline": [
+    {
+      "id": "ch_1",
+      "title": "Understanding Agentic AI Architecture",
+      "description": "Comprehensive overview of agentic AI, covering definitions, agent roles, orchestration layers, and adaptability.",
+      "parent_id": null,
+      "level": 1,
+      "order": 1,
+      "expected_word_count": 1000,
+      "is_leaf": false
+    },
+    {
+      "id": "ch_1_sec_1",
+      "title": "Core Principles and System Architecture of Agentic AI",
+      "description": "Explores the definition by Andrew Ng, agent roles, orchestration, and state-aware adaptability.",
+      "parent_id": "ch_1",
+      "level": 2,
+      "order": 1,
+      "expected_word_count": 1000,
+      "is_leaf": true
+    }
+  ],
+  "evidence_buckets": {
+    "ch_1_sec_1": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  "outline_generation_complete": true,
+  "outline_leaf_nodes": [
+    {
+      "id": "ch_1_sec_1",
+      "title": "Core Principles and System Architecture of Agentic AI",
+      "description": "Explores the definition by Andrew Ng, agent roles, orchestration, and state-aware adaptability.",
+      "parent_id": "ch_1",
+      "level": 2,
+      "order": 1,
+      "expected_word_count": 1000,
+      "is_leaf": true
+    }
+  ],
+  "current_leaf_index": 1,
+  "rolling_memory_summary": "Chapter 'Understanding Agentic AI Architecture': 1 sections completed (470 words). Sections: Core Principles and System Architecture of Agentic AI.",
+  "previous_section_tail": "",
+  "section_writing_complete": false,
+  "model_in_use": "gemini-3.5-flash-lite",
+  "research_phase": "done",
+  "completed_sections": [
+    {
+      "leaf_id": "ch_1_sec_1",
+      "title": "Core Principles and System Architecture of Agentic AI",
+      "file_path": "output\\run_20261123_235942_b6136a\\sections\\ch_1_sec_1.md",
+      "word_count": 470,
+      "sources": [
+        "Agentic AI Explained: A Guide for the Enterprise | C3 AI - https://c3.ai/blog/agentic-ai-explained"
+      ]
+    }
+  ]
+}

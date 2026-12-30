@@ -1,0 +1,114 @@
+{
+  "topic": "what is agentic ai , explain in only one section",
+  "run_id": "run_20261124_000550_e341bf",
+  "sections_per_topic": 1,
+  "search_max_results": 1,
+  "toc": [
+    {
+      "title": "Comprehensive Analysis and Definition of Agentic Artificial Intelligence",
+      "description": "This single section thoroughly explains the core concepts, architecture, and practical implications of Agentic AI.",
+      "order": 1
+    }
+  ],
+  "toc_approval_status": "approved",
+  "toc_user_feedback": null,
+  "current_section_index": 1,
+  "deduped_blocks": [
+    {
+      "claim": "An AI agent is defined as an individual computational entity that can perceive its environment, reason, and execute actions to meet objectives.",
+      "source_id": "source_1",
+      "canonical_ref": "",
+      "subtopic_label": "AI Agent Definition",
+      "verbatim": "An AI agent refers to an individual computational entity capable of perceiving its environment, reasoning about available information, and executing actions to achieve specified objectives.",
+      "source_url": "https://www.mdpi.com/2673-2688/7/6/219",
+      "source_title": "Agentic AI: A Perspective on Architecture, Frameworks and Applications"
+    },
+    {
+      "claim": "An agentic AI system is an integrated architecture consisting of one or more AI agents and supporting components like memory, planning, tool use, and orchestration.",
+      "source_id": "source_1",
+      "canonical_ref": "",
+      "subtopic_label": "Agentic AI System Definition",
+      "verbatim": "An agentic AI system refers to an integrated architecture composed of one or more AI agents together with supporting components such as memory, planning, tool use, and orchestration mechanisms.",
+      "source_url": "https://www.mdpi.com/2673-2688/7/6/219",
+      "source_title": "Agentic AI: A Perspective on Architecture, Frameworks and Applications"
+    },
+    {
+      "claim": "Agentic AI is a broad paradigm for AI systems characterized by autonomous, goal-directed, adaptive, and context-aware behavior.",
+      "source_id": "source_1",
+      "canonical_ref": "",
+      "subtopic_label": "Agentic AI Paradigm",
+      "verbatim": "Agentic AI is used as the broader paradigm describing AI systems that exhibit autonomous, goal-directed, adaptive, and context-aware behavior.",
+      "source_url": "https://www.mdpi.com/2673-2688/7/6/219",
+      "source_title": "Agentic AI: A Perspective on Architecture, Frameworks and Applications"
+    },
+    {
+      "claim": "In the context of the review, 'agent' refers to an individual reasoning entity and 'agentic AI system' refers to the complete operational framework.",
+      "source_id": "source_1",
+      "canonical_ref": "",
+      "subtopic_label": "Terminology",
+      "verbatim": "Throughout this review, the term agent refers to an individual reasoning entity, while agentic AI system refers to the complete operational framework in which one or more agents",
+      "source_url": "https://www.mdpi.com/2673-2688/7/6/219",
+      "source_title": "Agentic AI: A Perspective on Architecture, Frameworks and Applications"
+    }
+  ],
+  "master_outline": [
+    {
+      "id": "ch_1",
+      "title": "Understanding Agentic Artificial Intelligence",
+      "description": "Comprehensive overview of agentic AI definitions, architectures, and the overarching paradigm.",
+      "parent_id": null,
+      "level": 1,
+      "order": 1,
+      "expected_word_count": 1000,
+      "is_leaf": false
+    },
+    {
+      "id": "ch_1_sec_1",
+      "title": "Core Definitions and Architecture of Agentic AI",
+      "description": "Exploration of AI agents, system architectures, paradigms, and operational terminology.",
+      "parent_id": "ch_1",
+      "level": 2,
+      "order": 1,
+      "expected_word_count": 1000,
+      "is_leaf": true
+    }
+  ],
+  "evidence_buckets": {
+    "ch_1_sec_1": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "outline_generation_complete": true,
+  "outline_leaf_nodes": [
+    {
+      "id": "ch_1_sec_1",
+      "title": "Core Definitions and Architecture of Agentic AI",
+      "description": "Exploration of AI agents, system architectures, paradigms, and operational terminology.",
+      "parent_id": "ch_1",
+      "level": 2,
+      "order": 1,
+      "expected_word_count": 1000,
+      "is_leaf": true
+    }
+  ],
+  "current_leaf_index": 1,
+  "rolling_memory_summary": "Chapter 'Understanding Agentic Artificial Intelligence': 1 sections completed (379 words). Sections: Core Definitions and Architecture of Agentic AI.",
+  "previous_section_tail": "",
+  "section_writing_complete": false,
+  "model_in_use": "gemini-3.5-flash-lite",
+  "research_phase": "done",
+  "completed_sections": [
+    {
+      "leaf_id": "ch_1_sec_1",
+      "title": "Core Definitions and Architecture of Agentic AI",
+      "file_path": "output\\run_20261124_000550_e341bf\\sections\\ch_1_sec_1.md",
+      "word_count": 379,
+      "sources": [
+        "Agentic AI: A Perspective on Architecture, Frameworks and Applications - https://www.mdpi.com/2673-2688/7/6/219"
+      ]
+    }
+  ]
+}

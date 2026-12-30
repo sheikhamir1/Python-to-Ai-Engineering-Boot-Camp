@@ -1,0 +1,112 @@
+[2026-11-23 23:43:49] Graph compiled with checkpointer: memory
+[2026-11-23 23:45:06] Graph compiled with checkpointer: memory
+[2026-11-23 23:45:33] PROCESS START: toc_generator_node | topic='what is agentic ai'
+[2026-11-23 23:45:33] TOC Generator: topic='what is agentic ai'
+[2026-11-23 23:45:33] API CALL: Gemini.structured_output | schema=TOCOutput, node=toc_generator_node
+[2026-11-23 23:45:34] API CALL: Gemini.generate_content | model=gemini-3.1-flash-lite, node=toc_generator_node, tier=gemini, prefer_primary=True, input_tokens=623
+[2026-11-23 23:45:40] ERROR: gemini attempt 1/5 failed in node=toc_generator_node, error_type=other_error | 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[2026-11-23 23:45:40] gemini: other_error detected, waiting 10s before retry 2/5
+[2026-11-23 23:45:50] API CALL: Gemini.generate_content | model=gemini-3.1-flash-lite, node=toc_generator_node, tier=gemini, prefer_primary=True, input_tokens=623
+[2026-11-23 23:45:54] ERROR: gemini attempt 2/5 failed in node=toc_generator_node, error_type=other_error | 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[2026-11-23 23:45:54] gemini: other_error detected, waiting 15s before retry 3/5
+[2026-11-23 23:46:09] API CALL: Gemini.generate_content | model=gemini-3.1-flash-lite, node=toc_generator_node, tier=gemini, prefer_primary=True, input_tokens=623
+[2026-11-23 23:46:14] ERROR: gemini attempt 3/5 failed in node=toc_generator_node, error_type=other_error | 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[2026-11-23 23:46:14] gemini: other_error detected, waiting 20s before retry 4/5
+[2026-11-23 23:46:34] API CALL: Gemini.generate_content | model=gemini-3.1-flash-lite, node=toc_generator_node, tier=gemini, prefer_primary=True, input_tokens=623
+[2026-11-23 23:51:23] Graph compiled with checkpointer: memory
+[2026-11-23 23:51:28] PROCESS START: toc_generator_node | topic='what is agentic ai'
+[2026-11-23 23:51:28] TOC Generator: topic='what is agentic ai'
+[2026-11-23 23:51:28] API CALL: Gemini.structured_output | schema=TOCOutput, node=toc_generator_node
+[2026-11-23 23:51:28] API CALL: Gemini.generate_content | model=gemini-3.1-flash-lite, node=toc_generator_node, tier=gemini, prefer_primary=True, input_tokens=623
+[2026-11-23 23:51:32] ERROR: gemini attempt 1/5 failed in node=toc_generator_node, error_type=other_error | 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[2026-11-23 23:51:32] gemini: other_error detected, waiting 10s before retry 2/5
+[2026-11-23 23:51:42] API CALL: Gemini.generate_content | model=gemini-3.1-flash-lite, node=toc_generator_node, tier=gemini, prefer_primary=True, input_tokens=623
+[2026-11-23 23:51:46] ERROR: gemini attempt 2/5 failed in node=toc_generator_node, error_type=other_error | 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[2026-11-23 23:51:46] gemini: other_error detected, waiting 15s before retry 3/5
+[2026-11-23 23:52:01] API CALL: Gemini.generate_content | model=gemini-3.1-flash-lite, node=toc_generator_node, tier=gemini, prefer_primary=True, input_tokens=623
+[2026-11-23 23:52:07] ERROR: gemini attempt 3/5 failed in node=toc_generator_node, error_type=other_error | 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[2026-11-23 23:52:07] gemini: other_error detected, waiting 20s before retry 4/5
+[2026-11-23 23:52:27] API CALL: Gemini.generate_content | model=gemini-3.1-flash-lite, node=toc_generator_node, tier=gemini, prefer_primary=True, input_tokens=623
+[2026-11-23 23:52:45] ERROR: gemini attempt 4/5 failed in node=toc_generator_node, error_type=other_error | 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[2026-11-23 23:52:45] gemini: other_error detected, waiting 25s before retry 5/5
+[2026-11-23 23:53:10] API CALL: Gemini.generate_content | model=gemini-3.1-flash-lite, node=toc_generator_node, tier=gemini, prefer_primary=True, input_tokens=623
+[2026-11-23 23:53:14] ERROR: gemini attempt 5/5 failed in node=toc_generator_node, error_type=other_error | 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[2026-11-23 23:53:14] gemini: all 5 retries exhausted, switching model
+[2026-11-23 23:53:14] API CALL: Gemini.generate_content | model=gemini-3.5-flash-lite, node=toc_generator_node, tier=gemini, fallback=True, input_tokens=623
+[2026-11-23 23:53:16] TOKEN USAGE: node=toc_generator_node | input_tokens=623 | output_tokens=435 | total_tokens=1058
+[2026-11-23 23:53:16] STATE CHANGE: model_in_use = None -> gemini-3.5-flash-lite
+[2026-11-23 23:53:16] TOC Generator: generated 8 sections
+[2026-11-23 23:53:16]   Section 1: Introduction to Agentic AI and Core Definitions - Explores the fundamental concepts of Agentic AI, defining how autonomous agents differ from traditional generative AI models....
+[2026-11-23 23:53:16]   Section 2: Architectural Components of Agentic AI Systems - Examines the core technical building blocks, including planning modules, memory systems, and tool integration interfaces....
+[2026-11-23 23:53:16]   Section 3: Autonomous Decision Making and Goal Pursuit - Analyzes how agentic systems break down high-level objectives into sequential steps and execute them without constant human intervention....
+[2026-11-23 23:53:16]   Section 4: Tool Use and External Environment Interaction - Covers how agentic AI utilizes APIs, code interpreters, and external software environments to accomplish complex tasks....
+[2026-11-23 23:53:16]   Section 5: Multi-Agent Collaboration and Communication - Discusses frameworks where multiple autonomous agents interact, negotiate, and collaborate to solve large-scale problems....
+[2026-11-23 23:53:16]   Section 6: Real-World Applications and Industry Use Cases - Reviews current implementations of agentic AI across software engineering, enterprise automation, and scientific research....
+[2026-11-23 23:53:16]   Section 7: Safety, Alignment, and Control Challenges - Addresses the risks of autonomous agent behavior, alignment problems, and strategies for maintaining human oversight....
+[2026-11-23 23:53:16]   Section 8: Future Trajectories and Evolution of Agentic Systems - Looks ahead at the future research directions and technological advancements expected in the field of agentic artificial intelligence....
+[2026-11-23 23:53:16] STATE CHANGE: toc_approval_status = None -> pending
+[2026-11-23 23:53:16] STATE CHANGE: research_phase = toc_planning -> toc_planning
+[2026-11-23 23:53:16] PROCESS END: toc_generator_node | sections=8
+[2026-11-23 23:53:16] PROCESS START: toc_approval_node | toc_approval_status=pending
+[2026-11-23 23:53:16] TOC Approval: 8 sections pending user decision
+[2026-11-23 23:53:16] ============================================================
+[2026-11-23 23:53:16] TABLE OF CONTENTS — PENDING APPROVAL
+[2026-11-23 23:53:16] ============================================================
+[2026-11-23 23:53:16] Topic: what is agentic ai
+[2026-11-23 23:53:16] TOC:
+1. Introduction to Agentic AI and Core Definitions — Explores the fundamental concepts of Agentic AI, defining how autonomous agents differ from traditional generative AI models.
+2. Architectural Components of Agentic AI Systems — Examines the core technical building blocks, including planning modules, memory systems, and tool integration interfaces.
+3. Autonomous Decision Making and Goal Pursuit — Analyzes how agentic systems break down high-level objectives into sequential steps and execute them without constant human intervention.
+4. Tool Use and External Environment Interaction — Covers how agentic AI utilizes APIs, code interpreters, and external software environments to accomplish complex tasks.
+5. Multi-Agent Collaboration and Communication — Discusses frameworks where multiple autonomous agents interact, negotiate, and collaborate to solve large-scale problems.
+6. Real-World Applications and Industry Use Cases — Reviews current implementations of agentic AI across software engineering, enterprise automation, and scientific research.
+7. Safety, Alignment, and Control Challenges — Addresses the risks of autonomous agent behavior, alignment problems, and strategies for maintaining human oversight.
+8. Future Trajectories and Evolution of Agentic Systems — Looks ahead at the future research directions and technological advancements expected in the field of agentic artificial intelligence.
+[2026-11-23 23:53:16] ============================================================
+[2026-11-23 23:53:16] END OF TOC
+[2026-11-23 23:53:16] ============================================================
+[2026-11-23 23:57:17] PROCESS START: toc_approval_node | toc_approval_status=pending
+[2026-11-23 23:57:17] TOC Approval: 8 sections pending user decision
+[2026-11-23 23:57:17] ============================================================
+[2026-11-23 23:57:17] TABLE OF CONTENTS — PENDING APPROVAL
+[2026-11-23 23:57:17] ============================================================
+[2026-11-23 23:57:17] Topic: what is agentic ai
+[2026-11-23 23:57:17] TOC:
+1. Introduction to Agentic AI and Core Definitions — Explores the fundamental concepts of Agentic AI, defining how autonomous agents differ from traditional generative AI models.
+2. Architectural Components of Agentic AI Systems — Examines the core technical building blocks, including planning modules, memory systems, and tool integration interfaces.
+3. Autonomous Decision Making and Goal Pursuit — Analyzes how agentic systems break down high-level objectives into sequential steps and execute them without constant human intervention.
+4. Tool Use and External Environment Interaction — Covers how agentic AI utilizes APIs, code interpreters, and external software environments to accomplish complex tasks.
+5. Multi-Agent Collaboration and Communication — Discusses frameworks where multiple autonomous agents interact, negotiate, and collaborate to solve large-scale problems.
+6. Real-World Applications and Industry Use Cases — Reviews current implementations of agentic AI across software engineering, enterprise automation, and scientific research.
+7. Safety, Alignment, and Control Challenges — Addresses the risks of autonomous agent behavior, alignment problems, and strategies for maintaining human oversight.
+8. Future Trajectories and Evolution of Agentic Systems — Looks ahead at the future research directions and technological advancements expected in the field of agentic artificial intelligence.
+[2026-11-23 23:57:17] ============================================================
+[2026-11-23 23:57:17] END OF TOC
+[2026-11-23 23:57:17] ============================================================
+[2026-11-23 23:57:17] TOC Approval: user response received
+[2026-11-23 23:57:17] TOC Approval: user approved TOC
+[2026-11-23 23:57:17] PROCESS END: toc_approval_node | approved
+[2026-11-23 23:57:17] PROCESS START: section_writer_node | section_index=0, topic='what is agentic ai'
+[2026-11-23 23:57:17] Section Writer: writing section 1/8: 'Introduction to Agentic AI and Core Definitions'
+[2026-11-23 23:57:17] API CALL: Tavily.init | max_results=1, search_depth=advanced
+[2026-11-23 23:57:17] Section Writer: search query='what is agentic ai Introduction to Agentic AI and Core Definitions Explores the fundamental concepts of Agentic AI, defining how autonomous agents differ from traditional generative AI models.'
+[2026-11-23 23:57:17] API CALL: Tavily.search_many | queries=[what is agentic ai Introduction to Agentic AI and Core Definitions Explores the fundamental concepts of Agentic AI, defining how autonomous agents differ from traditional generative AI models.], iteration=1
+[2026-11-23 23:57:21] Section Writer: Tavily returned 1 results
+[2026-11-23 23:57:21]   Source 1: tokens=290
+[2026-11-23 23:57:21] Section Writer: total findings_tokens=290 (total for 1 findings)
+[2026-11-23 23:57:21] Gemma model: gemma-4-31b-it
+[2026-11-23 23:57:21] Processing 1 findings in batches of 5
+[2026-11-23 23:57:21] Wait between batches: 5s
+[2026-11-23 23:57:21]   Finding 1 INPUT (raw data):
+1161
+[2026-11-23 23:57:21]   Finding 1: trying model=gemma-4-31b-it (gemma-primary)
+[2026-11-23 23:57:56] ERROR: gemma-primary attempt 1/5 failed in node=section_writer_node, error_type=other_error | 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[2026-11-23 23:57:56] gemma-primary: other_error detected, waiting 10s before retry 2/5
+[2026-11-23 23:58:59] Graph compiled with checkpointer: memory
+[2026-11-23 23:59:42] PROCESS START: toc_generator_node | topic='whaat is agentic ai , explain only i one section'
+[2026-11-23 23:59:42] TOC Generator: topic='whaat is agentic ai , explain only i one section'
+[2026-11-23 23:59:42] API CALL: Gemini.structured_output | schema=TOCOutput, node=toc_generator_node
+[2026-11-23 23:59:42] API CALL: Gemini.generate_content | model=gemini-3.1-flash-lite, node=toc_generator_node, tier=gemini, prefer_primary=True, input_tokens=630
+[2026-11-23 23:59:47] ERROR: gemini attempt 1/5 failed in node=toc_generator_node, error_type=other_error | 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[2026-11-23 23:59:47] gemini: other_error detected, waiting 10s before retry 2/5
+[2026-11-23 23:59:57] API CALL: Gemini.generate_content | model=gemini-3.1-flash-lite, node=toc_generator_node, tier=gemini, prefer_primary=True, input_tokens=630
