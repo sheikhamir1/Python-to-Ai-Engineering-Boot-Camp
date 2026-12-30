@@ -1,0 +1,14 @@
+[Unit]
+Description=FastMCP Production Notes Server
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/mnt/d/Youtube/Python/18-Master MCP/CODE/class9
+Environment="PATH=/mnt/d/Youtube/Python/18-Master MCP/CODE/.venv/Scripts"
+ExecStart="/mnt/d/Youtube/Python/18-Master MCP/CODE/.venv/Scripts/uvicorn.exe" category9_production_server:app --host 0.0.0.0 --port 8000 --workers 4
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
