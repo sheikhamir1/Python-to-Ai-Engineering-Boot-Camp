@@ -1,0 +1,33 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+sqlalchemy==2.0.36
+alembic==1.13.3
+# psycopg2-binary ships prebuilt Windows wheels per Python version:
+# 2.9.10 covers Python 3.11-3.13, 2.9.13 adds the Python 3.14 wheel.
+psycopg2-binary==2.9.10; python_version < "3.14"
+psycopg2-binary==2.9.13; python_version >= "3.14"
+pgvector==0.3.6
+# pydantic 2.10.4 (+ pydantic-core 2.27.x) has wheels up to Python 3.13;
+# pydantic 2.12.5 (+ pydantic-core 2.41.5) provides the Python 3.14 wheels.
+# Both behave identically for this codebase (validated by the test suite).
+pydantic==2.10.4; python_version < "3.14"
+pydantic==2.12.5; python_version >= "3.14"
+pydantic-settings==2.7.1
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt<5
+python-multipart==0.0.18
+openai==1.57.0
+google-genai>=0.2.0
+httpx==0.28.1
+# tree-sitter is optional at runtime (symbol extraction degrades gracefully).
+# Wheel availability: 0.21.3 -> Python 3.11/3.12, 0.23.2 -> +3.13, 0.25.2 -> +3.14.
+tree-sitter==0.21.3; python_version < "3.13"
+tree-sitter==0.23.2; python_version == "3.13"
+tree-sitter==0.25.2; python_version >= "3.14"
+# tree-sitter-languages requires compatible wheel; install manually if available for your Python version
+gitpython==3.1.43
+python-dotenv==1.0.1
+tenacity==9.0.0
+pytest==8.3.4
+pytest-asyncio==0.24.0
