@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Page</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      /* Light theme */
+      :root {
+        --primary-color: #3498db;
+        --secondary-color: #2ecc71;
+        --background-color: #f9f9f9;
+        --text-color: #333;
+        --link-color: #2ecc71;
+      }
+
+      /* Dark theme */
+      /* :root {
+    --primary-color: #2ecc71;
+    --secondary-color: #3498db;
+    --background-color: #333;
+    --text-color: #f9f9f9;
+    --link-color: #2ecc71;
+} */
+
+      body {
+        font-family: "Open Sans", sans-serif;
+        transition: background-color 0.5s ease-in-out;
+      }
+
+      body.light {
+        background-color: var(--background-color);
+        color: var(--text-color);
+      }
+
+      body.dark {
+        background-color: var(--background-color);
+        color: var(--text-color);
+      }
+
+      header {
+        background-color: var(--primary-color);
+        color: #fff;
+      }
+
+      header nav ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+
+      header nav ul li {
+        display: inline-block;
+        margin-right: 20px;
+      }
+
+      header nav a {
+        color: #fff;
+        text-decoration: none;
+      }
+
+      header nav a:hover {
+        color: #fff;
+      }
+
+      main {
+        max-width: 800px;
+        margin: 0 auto;
+      }
+
+      section {
+        padding: 20px;
+        background-color: #f9f9f9;
+      }
+
+      h2 {
+        font-size: 24px;
+        font-weight: bold;
+        margin-bottom: 10px;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+
+      .grid-item {
+        background-color: #f9f9f9;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+
+      .grid-item h3 {
+        font-size: 18px;
+        font-weight: bold;
+        margin-bottom: 10px;
+      }
+
+      .grid-item p {
+        font-size: 14px;
+        color: #666;
+      }
+
+      footer {
+        background-color: var(--primary-color);
+        color: #fff;
+        padding: 20px;
+        text-align: center;
+      }
+
+      footer nav ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+
+      footer nav ul li {
+        display: inline-block;
+        margin-right: 20px;
+      }
+
+      footer nav a {
+        color: #fff;
+        text-decoration: none;
+      }
+
+      footer nav a:hover {
+        color: #fff;
+      }
+
+      /* Animations */
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+
+      @keyframes fadeOut {
+        from {
+          opacity: 1;
+        }
+        to {
+          opacity: 0;
+        }
+      }
+
+      .fade-in {
+        animation: fadeIn 0.5s ease-in-out;
+      }
+
+      .fade-out {
+        animation: fadeOut 0.5s ease-in-out;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="bg-gray-800 text-white py-4">
+      <nav class="container mx-auto flex justify-between items-center">
+        <a href="#" class="text-lg font-bold">Logo</a>
+        <ul class="flex items-center space-x-4">
+          <li><a href="#" class="text-gray-300 hover:text-white">Home</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white">About</a></li>
+          <li>
+            <a href="#" class="text-gray-300 hover:text-white">Contact</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="container mx-auto py-12">
+      <section class="bg-gray-100 py-12">
+        <h2 class="text-4xl font-bold mb-4">Search for anything</h2>
+        <div class="flex items-center space-x-4">
+          <input
+            type="search"
+            class="w-full p-4 pl-10 text-gray-700 focus:outline-none focus:ring-2 focus:ring-gray-200"
+            placeholder="Search..."
+          />
+          <button
+            class="bg-gray-800 hover:bg-gray-700 text-white font-bold py-2 px-4 rounded"
+          >
+            Search
+          </button>
+        </div>
+      </section>
+      <section class="bg-white py-12">
+        <h2 class="text-4xl font-bold mb-4">Features</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div class="bg-gray-100 p-4 rounded shadow-md">
+            <h3 class="text-lg font-bold mb-2">Feature 1</h3>
+            <p class="text-gray-700">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit
+              amet nulla auctor, vestibulum magna sed, convallis ex.
+            </p>
+          </div>
+          <div class="bg-gray-100 p-4 rounded shadow-md">
+            <h3 class="text-lg font-bold mb-2">Feature 2</h3>
+            <p class="text-gray-700">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit
+              amet nulla auctor, vestibulum magna sed, convallis ex.
+            </p>
+          </div>
+          <div class="bg-gray-100 p-4 rounded shadow-md">
+            <h3 class="text-lg font-bold mb-2">Feature 3</h3>
+            <p class="text-gray-700">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit
+              amet nulla auctor, vestibulum magna sed, convallis ex.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="bg-gray-800 text-white py-4">
+      <nav class="container mx-auto flex justify-between items-center">
+        <ul class="flex items-center space-x-4">
+          <li><a href="#" class="text-gray-300 hover:text-white">Terms</a></li>
+          <li>
+            <a href="#" class="text-gray-300 hover:text-white">Privacy</a>
+          </li>
+          <li>
+            <a href="#" class="text-gray-300 hover:text-white">Contact</a>
+          </li>
+        </ul>
+        <button
+          class="bg-gray-800 hover:bg-gray-700 text-white font-bold py-2 px-4 rounded"
+        >
+          Get in touch
+        </button>
+      </nav>
+    </footer>
+    <script>
+      // Add event listeners to buttons
+      document.querySelector(".search-button").addEventListener("click", () => {
+        // Fade in search input
+        document.querySelector(".search-input").classList.add("fade-in");
+      });
+
+      document
+        .querySelector(".get-in-touch-button")
+        .addEventListener("click", () => {
+          // Fade out footer
+          document.querySelector("footer").classList.add("fade-out");
+        });
+    </script>
+  </body>
+</html>
